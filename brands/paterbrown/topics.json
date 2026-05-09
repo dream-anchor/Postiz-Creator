@@ -1,0 +1,77 @@
+{
+  "pillars": {
+    "tour_tickets": {
+      "weight": 0.40,
+      "templates": [
+        {
+          "type": "city_announcement",
+          "trigger": "90 days before show",
+          "hook_ideas": [
+            "Wir kommen nach {city}.",
+            "{city}: Pater Brown ermittelt.",
+            "Mark the date: {date} in {city}."
+          ]
+        },
+        {
+          "type": "two_weeks_reminder",
+          "trigger": "14 days before show",
+          "hook_ideas": [
+            "Noch zwei Wochen bis {city}.",
+            "Die Klangwelt kommt in {venue}.",
+            "{city} – fast ausverkauft. Letzte Tickets."
+          ]
+        },
+        {
+          "type": "day_before",
+          "trigger": "1 day before show",
+          "hook_ideas": [
+            "Morgen Abend. {venue}. {city}.",
+            "Letzter Aufruf: Morgen in {city}."
+          ]
+        }
+      ]
+    },
+
+    "beatbox_backstage": {
+      "weight": 0.30,
+      "content_ideas": [
+        { "id": "bb_01", "title": "Kirchenglocken aus dem Mund", "description": "Wie der Beatboxer eine einzige Glocke zu einem vollen Kirchengeläut aufbaut — Schicht für Schicht live.", "format": "reel" },
+        { "id": "bb_02", "title": "Verfolgungsjagd", "description": "Schritte auf Kies, Atemlosigkeit, knarrende Türen — alles live aus einer Stimme.", "format": "reel" },
+        { "id": "bb_03", "title": "Windböe", "description": "Wie klingt neblige englische Landschaft aus einem Mund?", "format": "reel" },
+        { "id": "bb_04", "title": "Loop-Station erklärt", "description": "Was ist eine Loop-Station? Warum ist sie das Herzstück des Live-Hörspiels?", "format": "carousel_or_post" },
+        { "id": "bb_05", "title": "Probenmoment", "description": "Backstage-Atmosphäre: Alle drei bauen gemeinsam eine Szene auf.", "format": "photo_post" },
+        { "id": "bb_06", "title": "Stille vs. Sound", "description": "Kontrast: leere Bühne vs. dieselbe Bühne mit vollständiger Klangwelt. Kein Requisit.", "format": "post" },
+        { "id": "bb_07", "title": "Feuer aus dem Mund", "description": "Wie entsteht das Schmiedefeuer-Geräusch rein vokal?", "format": "reel" }
+      ]
+    },
+
+    "schauspieler_faktor": {
+      "weight": 0.15,
+      "content_ideas": [
+        { "id": "sf_01", "title": "13 Jahre Ein Fall für zwei", "description": "Antoine und Wanja kennen sich seit über einem Jahrzehnt aus dem ZDF. Warum jetzt die Bühne?", "format": "post" },
+        { "id": "sf_02", "title": "Antoine als Pater Brown", "description": "Was macht die Figur aus, wie ist Antoine an die Rolle herangegangen?", "format": "post" },
+        { "id": "sf_03", "title": "Wanja als Flambeau", "description": "Der Meisterdieb als Gegenspieler — Wanjas Zugang zur Figur.", "format": "post" },
+        { "id": "sf_04", "title": "4,5 Millionen Zuschauer", "description": "Zwei TV-Stars, die sich vor der Bühne neu kennenlernen. Das erste gemeinsame Bühnenprogramm.", "format": "post" },
+        { "id": "sf_05", "title": "Anekdote von der Probe", "description": "Eine echte, amüsante Anekdote aus den Proben — aus Antoines Perspektive.", "format": "post" }
+      ]
+    },
+
+    "wissen_kultur": {
+      "weight": 0.15,
+      "content_ideas": [
+        { "id": "wk_01", "title": "Wer ist Pater Brown?", "description": "G.K. Chesterton, 1911, 49 Kurzgeschichten — die Kurzbiografie der Kultfigur.", "format": "carousel" },
+        { "id": "wk_02", "title": "Pater Brown vs. Sherlock Holmes", "description": "Beide lösen Verbrechen, aber wie anders gehen sie vor? Philosophischer Vergleich.", "format": "post" },
+        { "id": "wk_03", "title": "Das blaue Kreuz — Inhalt", "description": "Worum geht es im ersten Fall des Abends? (spoilerfrei)", "format": "post" },
+        { "id": "wk_04", "title": "Die fallenden Brüder — Inhalt", "description": "Familiendrama, Schuld, Hochmut — was erwartet das Publikum im zweiten Fall?", "format": "post" },
+        { "id": "wk_05", "title": "Heinz Rühmann bis heute", "description": "Pater Brown in Kino (1960–68), ARD-Serie und BBC — die Geschichte der Adaptionen.", "format": "post", "note": "Keine Bilder von Rühmann/Fischer posten!" },
+        { "id": "wk_06", "title": "Was ist ein Live-Hörspiel?", "description": "Kein Theater, kein Hörbuch, keine Lesung — was ist das Format wirklich?", "format": "post" },
+        { "id": "wk_07", "title": "Chesterton Zitat", "description": "Ein Zitat aus Chestertons Werk als Denkanstoss — mit modernem Bezug.", "format": "post" }
+      ]
+    }
+  },
+
+  "rotation_state": {
+    "last_used_ids": [],
+    "note": "Routine A aktualisiert dieses Array nach jedem generierten Post"
+  }
+}

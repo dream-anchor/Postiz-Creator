@@ -1,0 +1,111 @@
+{
+  "brand": "paterbrown",
+  "name": "Pater Brown – Das Live-Hörspiel",
+  "website": "https://paterbrown.com",
+  "tickets_url": "https://paterbrown.com/termine",
+
+  "platforms": {
+    "instagram": { "active": true, "handle": "@paterbrown.live" },
+    "facebook": { "active": true, "handle": "@paterbrown" },
+    "linkedin": { "active": true, "handle": "@antoinemonot", "note": "Antoine's persönliches Profil, Format-Innovation/Producer-Story Tonality" }
+  },
+
+  "posting_schedule": {
+    "frequency": "3x pro Woche",
+    "preferred_days": ["dienstag", "donnerstag", "samstag"],
+    "preferred_time": "10:00"
+  },
+
+  "pillar_distribution": {
+    "tour_tickets": 0.40,
+    "beatbox_backstage_reels": 0.30,
+    "schauspieler_faktor": 0.15,
+    "wissen_kultur": 0.15
+  },
+
+  "tone": {
+    "voice": "Warm, neugierig, augenzwinkernd. Kluger Krimifreund, der im Foyer einen Hinweis gibt.",
+    "positive_words": ["live", "hautnah", "Sound", "Stimme", "Spannung", "miträtseln", "Kultfigur", "Klangwelt", "Atmosphäre", "Bühne", "eigene Kunstform"],
+    "forbidden_words": ["einzigartig", "Mega-Event", "Hammer-Show", "verpasst nicht"],
+    "style": "Kurze Hauptsätze, sparsam Adjektive, konkrete Klangbilder"
+  },
+
+  "hashtags": {
+    "primary": ["#PaterBrown", "#LiveHörspiel"],
+    "secondary": ["#AntoineMonot", "#WanjaMues", "#EinFallFürZwei", "#GKChesterton", "#Hörspiel", "#Theater", "#Beatbox", "#Krimi", "#LiveEntertainment", "#Tour2026", "#Tour2027"],
+    "cities": {
+      "münchen": "#München",
+      "hamburg": "#Hamburg",
+      "zürich": "#Zürich",
+      "köln": "#Köln",
+      "berlin": "#Berlin",
+      "stuttgart": "#Stuttgart",
+      "leipzig": "#Leipzig",
+      "erding": "#Erding",
+      "kempten": "#Kempten",
+      "baunatal": "#Baunatal",
+      "gießen": "#Gießen"
+    },
+    "per_post_count": { "primary": 2, "secondary": "3-5" }
+  },
+
+  "ctas": [
+    "Tickets & alle Termine: paterbrown.com",
+    "Jetzt Tickets sichern → paterbrown.com/termine",
+    "Zwei Krimis, ein Beatboxer, ein Abend. paterbrown.com",
+    "Sei dabei, wenn aus einer Stimme eine ganze Welt wird. paterbrown.com",
+    "Live erlebt — nicht beschreibbar. paterbrown.com"
+  ],
+
+  "pull_quotes": [
+    "Zwei Schauspieler. Alle Stimmen. Kein Bühnenbild. Kein Playback.",
+    "Radiomachen vor Publikum.",
+    "Eine Stimme, eine ganze Welt.",
+    "Von Kirchenglocken bis Windböen — alles live, alles aus einem Mund.",
+    "Krimi zum Miträtseln, Sound zum Staunen.",
+    "Pater Brown, neu erzählt für 2026."
+  ],
+
+  "compliance": {
+    "beatboxer": "IMMER generisch als 'Beatboxer' nennen, NIEMALS namentlich in Marketing-Posts",
+    "antoine": "Ausschließlich 'Antoine Monot', nicht 'Monot Jr.'",
+    "partner": "Konzertdirektion Landgraf → stets 'KL' abkürzen, niemals 'KDL'",
+    "fall_titel": {
+      "korrekt_1": "Das blaue Kreuz",
+      "korrekt_2": "Die fallenden Brüder",
+      "falsch": "Der Hammer Gottes (nicht die aktuelle Tour)"
+    },
+    "ein_fall_fuer_zwei": "Mit Anführungszeichen, nie kursiv",
+    "ticket_links": "Primär paterbrown.com/termine",
+    "bildrechte": "KEINE Bilder von Heinz Rühmann oder Ottfried Fischer posten"
+  },
+
+  "do_not_post": [
+    "Spoiler zur Auflösung der Fälle",
+    "Nicht offiziell bestätigte Termine",
+    "Politische oder religiöse Anspielungen rund um die Priester-Figur",
+    "Vergleiche die das Format abwerten (wie Hörbuch, Lesung, Stand-up)",
+    "Erfundene Pressezitate, Awards oder Zahlen",
+    "KI-generierte Bilder von Antoine, Wanja oder Beatboxer ohne explizite Freigabe"
+  ],
+
+  "tour_dates": [
+    { "date": "2026-09-05", "city": "München", "venue": "Alte Kongresshalle" },
+    { "date": "2026-10-23", "city": "Hamburg", "venue": "Friedrich-Ebert-Halle" },
+    { "date": "2026-12-16", "city": "Zürich", "venue": "Volkshaus – Weisser Saal", "currency": "CHF", "price_from": 45 },
+    { "date": "2027-01-20", "city": "Baunatal", "venue": "Stadthalle" },
+    { "date": "2027-01-21", "city": "Gießen", "venue": "Kongresshalle" },
+    { "date": "2027-11-16", "city": "Köln", "venue": "Volksbühne am Rudolfplatz", "time": "19:30" },
+    { "date": "2027-11-17", "city": "Stuttgart", "venue": "Theaterhaus am Pragsattel", "time": "20:15" },
+    { "date": "2027-12-02", "city": "Kempten", "venue": "Kornhaus" },
+    { "date": "2027-12-03", "city": "Erding", "venue": "Stadthalle" },
+    { "date": "2027-12-21", "city": "Leipzig", "venue": "Kupfersaal" },
+    { "date": "2027-12-22", "city": "Berlin", "venue": "Die Wühlmäuse" }
+  ],
+
+  "image_generation": {
+    "provider": "higsfield",
+    "style_prompt_base": "Atmospheric noir mystery illustration, warm candlelight, vintage 1920s British detective aesthetic, radio studio feel, microphone, theatrical stage elements. No people's faces, no real actors' likenesses.",
+    "avoid": "realistic portraits of Antoine Monot, Wanja Mues, or any named person"
+  }
+}
