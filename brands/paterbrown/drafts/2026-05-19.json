@@ -1,0 +1,21 @@
+{
+  "date": "2026-05-19",
+  "brand": "paterbrown",
+  "topic_id": "bb_01",
+  "pillar": "beatbox_backstage",
+  "image_prompt": "Atmospheric noir mystery illustration, vintage 1920s British detective aesthetic, warm candlelight glow, vintage microphone at center stage with a loop station device, abstract sound waves spiraling upward like church bells ringing into a cathedral ceiling, theatrical curtains framing the scene, rich dark tones with amber highlights, no faces, no people's likenesses, painterly style.",
+  "image_url": "PENDING",
+  "posts": {
+    "instagram": {
+      "caption": "Eine Glocke. Dann noch eine. Dann das volle Kirchengeläut — alles aus einem Mund. 🔔\n\nUnser Beatboxer baut Sounds auf wie ein Architekt: Schicht für Schicht, live vor dem Publikum. Die Loop-Station macht das Unsichtbare sichtbar. Was man hört, entsteht gerade erst.\n\nKein Playback. Kein Bühnenbild. Nur Stimme, Atem und der richtige Moment.\n\nDas ist Pater Brown – Das Live-Hörspiel.",
+      "hashtags": ["#PaterBrown", "#LiveHörspiel", "#Beatbox", "#Theater", "#Hörspiel", "#Krimi"],
+      "cta": "Jetzt Tickets sichern → paterbrown.com/termine"
+    },
+    "facebook": {
+      "text": "Was passiert, wenn eine einzige Stimme aus einer Glocke ein volles Kirchengeläut macht?\n\nUnser Beatboxer macht genau das — live auf der Bühne. Mit der Loop-Station legt er Klang um Klang übereinander: zuerst der Grundton, dann die zweite Glocke, dann die dritte, bis der Saal vibriert. Und das Publikum sieht, wie dieser Sound Schicht für Schicht entsteht.\n\nGenau das ist der Kern von Pater Brown – Das Live-Hörspiel: kein Playback, kein Bühnenbild, keine Tricks. Nur drei Menschen auf einer Bühne, die Kirchenschiffe, Verfolgungsjagden und neblige englische Landschaften entstehen lassen — ausschließlich mit Stimme und Atem.\n\nDie Kriminalfälle „Das blaue Kreuz" und „Die fallenden Brüder" nach G. K. Chesterton warten. Rätsel mit.",
+      "hashtags": ["#PaterBrown", "#LiveHörspiel", "#Beatbox", "#Hörspiel", "#GKChesterton"],
+      "cta": "Jetzt Tickets sichern → paterbrown.com/termine"
+    }
+  },
+  "status": "pending_approval"
+}
