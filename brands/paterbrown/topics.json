@@ -71,7 +71,7 @@
   },
 
   "rotation_state": {
-    "last_used_ids": [],
+    "last_used_ids": ["tt_munich_announce_2026-09-05"],
     "note": "Routine A aktualisiert dieses Array nach jedem generierten Post"
   }
 }
