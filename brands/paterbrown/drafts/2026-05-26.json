@@ -1,0 +1,35 @@
+{
+  "date": "2026-05-26",
+  "brand": "paterbrown",
+  "topic_id": "bb_01",
+  "pillar": "beatbox_backstage",
+  "image_prompt": "Atmospheric noir mystery illustration, warm candlelight glow inside an ancient stone church, vintage 1920s British setting, a single illuminated microphone in the center foreground, bronze church bells visible overhead through arched gothic windows, fog drifting in from outside, theatrical stage lighting from below, deep shadows and golden highlights, moody cinematic composition. No people, no faces, no real person likenesses.",
+  "image_url": "PENDING",
+  "posts": {
+    "instagram": {
+      "caption": "Eine Stimme. Erst eine Glocke. Dann zwei. Dann ein ganzes Kirchengeläut — live auf der Bühne.\n\nKein Instrument. Kein Playback. Nur ein Mund — und plötzlich schwingen Bronze-Töne durch den Raum.\n\nUnser Beatboxer baut jede Klangwelt Schicht für Schicht auf. Was als einzelner Ton beginnt, wird in Sekunden zu vollständigem Kirchengeläut. Loop für Loop. Live sichtbar.\n\nSo klingt die Welt von Pater Brown.\n\nZwei Fälle: „Das blaue Kreuz" und „Die fallenden Brüder". Drei Stimmen. Kein Bühnenbild.",
+      "hashtags": [
+        "#PaterBrown",
+        "#LiveHörspiel",
+        "#Beatbox",
+        "#Hörspiel",
+        "#Theater",
+        "#AntoineMonot",
+        "#WanjaMues"
+      ],
+      "cta": "Jetzt Tickets sichern → paterbrown.com/termine"
+    },
+    "facebook": {
+      "text": "Kirchenglocken entstehen nicht aus Bronze — sie entstehen aus einem Mund.\n\nSo läuft das bei uns: Unser Beatboxer startet mit einem einzigen Ton. Dann legt er die nächste Schicht drauf. Und die nächste. Die Loop-Station hält alles fest. Nach wenigen Sekunden bist du mitten im viktorianischen England — Kirchengeläut, nebliger Morgen, Schritte auf Kopfsteinpflaster.\n\nKein Bühnenbild. Kein Playback. Alles live, alles sichtbar.\n\nDas ist das Herzstück von Pater Brown – Das Live-Hörspiel. Antoine Monot und Wanja Mues — bekannt aus „Ein Fall für zwei" — spielen dabei alle Rollen: Pater Brown, Flambeau, den Erzähler, die Verdächtigen.\n\nZwei Fälle pro Abend: „Das blaue Kreuz" und „Die fallenden Brüder". Krimi zum Miträtseln, Sound zum Staunen. Und du rätsels mit.",
+      "hashtags": [
+        "#PaterBrown",
+        "#LiveHörspiel",
+        "#Beatbox",
+        "#Hörspiel",
+        "#Theater"
+      ],
+      "cta": "Jetzt Tickets sichern → paterbrown.com/termine"
+    }
+  },
+  "status": "pending_approval"
+}
