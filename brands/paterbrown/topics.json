@@ -71,7 +71,7 @@
   },
 
   "rotation_state": {
-    "last_used_ids": [],
+    "last_used_ids": ["wk_06"],
     "note": "Routine A aktualisiert dieses Array nach jedem generierten Post"
   }
 }
